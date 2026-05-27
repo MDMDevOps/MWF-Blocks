@@ -1,4 +1,4 @@
-# MWF Block Addons
+# MWF Blocks
 
 [![WordPress](https://img.shields.io/badge/WordPress-6.0%2B-3858e9?logo=wordpress&logoColor=fff)](https://wordpress.org/)
 [![PHP](https://img.shields.io/badge/PHP-8.2%2B-777bb4?logo=php&logoColor=fff)](https://www.php.net/)
@@ -6,70 +6,58 @@
 
 Addons and enhancements for the WordPress core blocks.
 
-## Getting Started
+## Description
 
-1. Clone or download this repository.
-2. Run the scaffold script to personalize it for your plugin:
+MWF Blocks bundles several block enhancement packages into a single WordPress plugin:
 
-```bash
-composer run create-plugin
-```
+- **Button Block Enhancements** — extended controls for the core button block
+- **Navigation Block Enhancements** — extended controls for the core navigation block
+- **Block Preset Classes** — register preset CSS classes selectable in the block editor
+- **Featured Image Block Fallback** — fallback image support for the featured image block
+- **Enable List Icons** — icon support for the core list block
+- **Responsive Grid Extension** — responsive column controls for the core group/grid block
 
-The script will prompt for your plugin name, namespace, and other details, then perform a global search-and-replace across all source files.
+## Requirements
 
-3. Install dependencies:
+- WordPress 6.0+
+- PHP 8.2+
+
+## Installation
+
+Download the latest release zip from the [Releases](https://github.com/MDMDevOps/MWF-Blocks/releases) page and install it through **Plugins > Add New > Upload Plugin**.
+
+## Development
+
+### Prerequisites
+
+- PHP 8.2+
+- Composer
+- Node.js + npm
+- Docker (for release builds)
+
+### Setup
 
 ```bash
 composer install
 npm install
+npm run build
 ```
 
-4. Compile assets:
+### Linting
 
 ```bash
-npm run compile
+composer run phpstan      # PHPStan static analysis
+composer run phpsniff     # PHP_CodeSniffer
+composer run phpunit      # PHPUnit tests
 ```
 
-## Architecture
-
-| Path | Purpose |
-|------|---------|
-| `mwf-block-addons.php` | WordPress plugin header and bootstrap |
-| `inc/Controller.php` | Service container setup and hook registration |
-| `inc/Services/` | Reusable utility services (URL/path resolvers) |
-| `inc/Utilities.php` | Static path/URL helpers |
-| `src/` | TypeScript/SCSS source for editor and frontend assets |
-| `scripts/` | Build and scaffold tooling |
-
-## Scripts
-
-| Command | Description |
-|---------|-------------|
-| `composer run create-plugin` | Scaffold this starter into a named plugin |
-| `npm run build` | Lint, fix, and compile all assets |
-| `npm run compile` | Compile TypeScript and SCSS |
-| `npm run start` | Watch for changes (development) |
-| `composer run phpunit` | Run PHPUnit tests |
-| `composer run phpstan` | Run PHPStan static analysis |
-| `composer run phpsniff` | Run PHP_CodeSniffer |
-
-## Using as a Composer Dependency
-
-This plugin is designed to run standalone or as a Composer dependency inside another plugin or theme:
+### Building a Release
 
 ```bash
-composer require mwf/block-addons
+composer run build-release:docker
 ```
 
-```php
-use Mwf\Blocks\Controller as PlaceholderPlugin;
-
-$controller = new PlaceholderPlugin(
-    plugin_dir_url( __FILE__ ) . 'vendor/mwf/block-addons/',
-    plugin_dir_path( __FILE__ ) . 'vendor/mwf/block-addons/'
-);
-$controller->mount();
-```
+This produces a `mwf-blocks.zip` ready for distribution. The build runs inside Docker to ensure a clean, reproducible environment, and runs the PHP-Scoper dependency isolation step automatically.
 
 ## License
 

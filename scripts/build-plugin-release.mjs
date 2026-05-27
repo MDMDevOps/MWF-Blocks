@@ -29,9 +29,8 @@ main();
 
 function getPluginFolderName() {
 	const packageName = composerJson.name ?? path.basename( rootDir );
-	const packageSlug = packageName.split( '/' ).pop() ?? packageName;
 
-	return packageSlug.replaceAll( /[^a-z0-9._-]/gi, '-' );
+	return packageName.replaceAll( '/', '-' ).replaceAll( /[^a-z0-9._-]/gi, '-' );
 }
 
 function getPluginNamespace() {

@@ -35,10 +35,10 @@
         "bmd/block-preset-classes": "*",
         "bmd/featured-image-block-fallback": "*",
         "bmd/enable-list-icons": "*",
-        "bmd/responsive-grid-extension": "*"
+        "bmd/responsive-grid-extension": "*",
+        "bmd/github-wp-updater": "^0.1.2"
     },
     "require-dev": {
-        "bmd/github-wp-updater": "^0.1.2",
         "squizlabs/php_codesniffer": "^3.7",
         "phpunit/phpunit": "^9.6",
         "symfony/var-dumper": "*",
@@ -78,7 +78,8 @@
                 "LICENSE",
                 "license.txt",
                 "vendor",
-                "mwf-blocks.php"
+                "mwf-blocks.php",
+                "cache"
             ]
         },
         "wpify-scoper": {

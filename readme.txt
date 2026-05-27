@@ -1,9 +1,9 @@
-=== MWF Block Addons ===
-Contributors: Mid-West Family Madison
-Tags: wordpress, plugin
+=== MWF Blocks ===
+Contributors: midwestfamilymadison
+Tags: blocks, gutenberg, button, navigation, grid
 Requires at least: 6.0
 Tested up to: 6.9
-Stable tag: 1.0.0
+Stable tag: 1.0.1
 Requires PHP: 8.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -12,30 +12,26 @@ Addons and enhancements for the WordPress core blocks.
 
 == Description ==
 
-Addons and enhancements for the WordPress core blocks.
+MWF Blocks bundles several block enhancement packages into a single WordPress plugin:
+
+* **Button Block Enhancements** — extended controls for the core button block
+* **Navigation Block Enhancements** — extended controls for the core navigation block
+* **Block Preset Classes** — register preset CSS classes selectable in the block editor
+* **Featured Image Block Fallback** — fallback image support for the featured image block
+* **Enable List Icons** — icon support for the core list block
+* **Responsive Grid Extension** — responsive column controls for the core group/grid block
 
 == Installation ==
 
-= Install as a WordPress plugin =
-
-1. Download or clone the plugin to your `wp-content/plugins` directory.
-2. Run `composer install` to install PHP dependencies.
-3. Run `npm install && npm run compile` to build JavaScript and CSS assets.
-4. Activate the plugin in **Plugins > Installed Plugins**.
-
-= Install via Composer (library usage) =
-
-`composer require mwf/blocks`
-
-`require_once __DIR__ . '/vendor/autoload.php';`
-
-`use Mwf\Blocks\Controller;`
-
-`$controller = new Controller( plugin_dir_url( __FILE__ ) . 'vendor/mwf/blocks/', plugin_dir_path( __FILE__ ) . 'vendor/mwf/blocks/' );`
-
-`$controller->mount();`
+1. Download the latest release zip from the GitHub releases page.
+2. In your WordPress admin, go to **Plugins > Add New > Upload Plugin**.
+3. Upload the zip file and activate the plugin.
 
 == Changelog ==
+
+= 1.0.1 =
+
+* Update bundled dependencies and release packaging.
 
 = 1.0.0 =
 

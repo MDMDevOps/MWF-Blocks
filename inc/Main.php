@@ -10,8 +10,6 @@
 
 namespace Mwf\Blocks;
 
-use DI;
-
 use Bmd\ {
 	ButtonBlockEnhancements,
 	NavBlockEnhancements,

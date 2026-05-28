@@ -112,7 +112,7 @@ class Main
 		$builder->addDefinitions( __DIR__ . '/Extensions/EnableListIcons.php' );
 		$builder->addDefinitions( __DIR__ . '/Extensions/ResponsiveGridExtension.php' );
 		$builder->addDefinitions( [ 'package' => $this->config['package'] ] );
-		
+
 		self::$services = $builder->build();
 
 		// Late setup of dynamic properties.
@@ -138,7 +138,7 @@ class Main
 		self::$services->get( FeaturedImageBlockFallback\Controller::class );
 		self::$services->get( EnableListIcons\Controller::class );
 		self::$services->get( ResponsiveGridExtension\Controller::class );
-		
+
 		do_action( "{$this->config['package']}_loaded" );
 	}
 

@@ -25,18 +25,4 @@ use DI\Attribute\Inject;
  */
 class Controller extends Module
 {
-	/**
-	 * Mount bundled block enhancement extensions.
-	 *
-	 * @param ButtonBlockEnhancements\Controller $button_enhancements Button enhancement hook registrar.
-	 * @param NavBlockEnhancements\Controller    $nav_enhancements    Navigation enhancement hook registrar.
-	 *
-	 * @return void
-	 */
-	// #[Inject]
-	// public function mountExtensions(
-	// 	ButtonBlockEnhancements\Controller $button_enhancements,
-	// 	NavBlockEnhancements\Controller $nav_enhancements,
-	// ): void {
-	// }
 }

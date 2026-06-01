@@ -28,4 +28,14 @@ abstract class Module
 	 */
 	#[Inject( 'package' )]
 	protected string $package = '';
+
+	/**
+	 * Constructor.
+	 *
+	 * @param string $package Package slug for this module.
+	 */
+	public function setPackage( string $package ): void
+	{
+		$this->package = trim( Utilities::slugify( $package ) );
+	}
 }

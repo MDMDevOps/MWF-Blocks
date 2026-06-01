@@ -8,16 +8,16 @@
     "packages": [
         {
             "name": "bmd/block-preset-classes",
-            "version": "0.3.6",
+            "version": "0.3.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bob-moore/Block-Preset-Classes.git",
-                "reference": "0eb29cb85f7e338758c89f6ca24d86d9f0df19fc"
+                "reference": "74e295a3e273f895c2a7fe0eddefef3b2a054160"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bob-moore/Block-Preset-Classes/zipball/0eb29cb85f7e338758c89f6ca24d86d9f0df19fc",
-                "reference": "0eb29cb85f7e338758c89f6ca24d86d9f0df19fc",
+                "url": "https://api.github.com/repos/bob-moore/Block-Preset-Classes/zipball/74e295a3e273f895c2a7fe0eddefef3b2a054160",
+                "reference": "74e295a3e273f895c2a7fe0eddefef3b2a054160",
                 "shasum": ""
             },
             "require": {
@@ -43,7 +43,8 @@
                     "composerjson": "composer-deps.json",
                     "composerlock": "composer-deps.lock",
                     "source-namespace-patches": [
-                        "DI\\"
+                        "DI\\",
+                        "Bmd\\GithubWpUpdater"
                     ]
                 },
                 "plugin-release": {
@@ -83,22 +84,22 @@
             "homepage": "https://github.com/bob-moore/Block-Preset-Classes",
             "support": {
                 "issues": "https://github.com/bob-moore/Block-Preset-Classes/issues",
-                "source": "https://github.com/bob-moore/Block-Preset-Classes/tree/0.3.6"
+                "source": "https://github.com/bob-moore/Block-Preset-Classes/tree/0.3.7"
             },
-            "time": "2026-05-25T16:56:19+00:00"
+            "time": "2026-06-01T13:38:04+00:00"
         },
         {
             "name": "bmd/button-block-enhancements",
-            "version": "v1.2.0",
+            "version": "v1.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bob-moore/Button-Block-Enhancements.git",
-                "reference": "3218b2cac113e958776337f1cb3d333a590f571d"
+                "reference": "ac8a39f26901b77db6bc6e63af3fe4d5d2307989"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bob-moore/Button-Block-Enhancements/zipball/3218b2cac113e958776337f1cb3d333a590f571d",
-                "reference": "3218b2cac113e958776337f1cb3d333a590f571d",
+                "url": "https://api.github.com/repos/bob-moore/Button-Block-Enhancements/zipball/ac8a39f26901b77db6bc6e63af3fe4d5d2307989",
+                "reference": "ac8a39f26901b77db6bc6e63af3fe4d5d2307989",
                 "shasum": ""
             },
             "require": {
@@ -129,7 +130,7 @@
                     ],
                     "source-namespace-patches": [
                         "DI\\",
-                        "Psr\\Container\\"
+                        "Bmd\\GithubWpUpdater"
                     ]
                 },
                 "plugin-release": {
@@ -143,6 +144,10 @@
                         "LICENSE",
                         "license.txt",
                         "button-block-enhancements.php"
+                    ],
+                    "exclude": [
+                        "*.map",
+                        "*.psd"
                     ]
                 }
             },
@@ -158,22 +163,22 @@
             "description": "Enable hover/focus colors and icon support to the core/button block",
             "support": {
                 "issues": "https://github.com/bob-moore/Button-Block-Enhancements/issues",
-                "source": "https://github.com/bob-moore/Button-Block-Enhancements/tree/v1.2.0"
+                "source": "https://github.com/bob-moore/Button-Block-Enhancements/tree/v1.2.2"
             },
-            "time": "2026-05-21T16:52:23+00:00"
+            "time": "2026-06-01T13:38:04+00:00"
         },
         {
             "name": "bmd/enable-list-icons",
-            "version": "v0.5.0",
+            "version": "v0.5.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bob-moore/enable-list-icons.git",
-                "reference": "398b049bde01c7e2e21f27082c66bdc3573165fa"
+                "reference": "ec8dd668b47b44771b652dcb333f5f3b57a1212c"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bob-moore/enable-list-icons/zipball/398b049bde01c7e2e21f27082c66bdc3573165fa",
-                "reference": "398b049bde01c7e2e21f27082c66bdc3573165fa",
+                "url": "https://api.github.com/repos/bob-moore/enable-list-icons/zipball/ec8dd668b47b44771b652dcb333f5f3b57a1212c",
+                "reference": "ec8dd668b47b44771b652dcb333f5f3b57a1212c",
                 "shasum": ""
             },
             "require": {
@@ -241,22 +246,22 @@
             "homepage": "https://github.com/bob-moore/enable-list-icons",
             "support": {
                 "issues": "https://github.com/bob-moore/enable-list-icons/issues",
-                "source": "https://github.com/bob-moore/enable-list-icons/tree/v0.5.0"
+                "source": "https://github.com/bob-moore/enable-list-icons/tree/v0.5.2"
             },
-            "time": "2026-05-28T19:59:10+00:00"
+            "time": "2026-06-01T13:38:04+00:00"
         },
         {
             "name": "bmd/featured-image-block-fallback",
-            "version": "v0.3.3",
+            "version": "v0.3.4",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bob-moore/Featured-Image-Block-Fallback.git",
-                "reference": "62b18413e9ab265fad3c34d27a2e0d0a5e1b9090"
+                "reference": "d9cc5af5e9bf07c63b78c89158d3983e0b698af1"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bob-moore/Featured-Image-Block-Fallback/zipball/62b18413e9ab265fad3c34d27a2e0d0a5e1b9090",
-                "reference": "62b18413e9ab265fad3c34d27a2e0d0a5e1b9090",
+                "url": "https://api.github.com/repos/bob-moore/Featured-Image-Block-Fallback/zipball/d9cc5af5e9bf07c63b78c89158d3983e0b698af1",
+                "reference": "d9cc5af5e9bf07c63b78c89158d3983e0b698af1",
                 "shasum": ""
             },
             "require": {
@@ -325,9 +330,9 @@
             "homepage": "https://github.com/bob-moore/Featured-Image-Block-Fallback",
             "support": {
                 "issues": "https://github.com/bob-moore/Featured-Image-Block-Fallback/issues",
-                "source": "https://github.com/bob-moore/Featured-Image-Block-Fallback/tree/v0.3.3"
+                "source": "https://github.com/bob-moore/Featured-Image-Block-Fallback/tree/v0.3.4"
             },
-            "time": "2026-05-26T16:48:50+00:00"
+            "time": "2026-06-01T13:38:05+00:00"
         },
         {
             "name": "bmd/github-wp-updater",
@@ -379,16 +384,16 @@
         },
         {
             "name": "bmd/navigation-block-enhancements",
-            "version": "v0.4.1",
+            "version": "v0.4.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bob-moore/Navigation-Block-Enhancements.git",
-                "reference": "fc78199bd39bb1c039a61ed26925331d8a9aca66"
+                "reference": "3d5d01f4a1fb4963d4829dbb2fac9caa5661fed7"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bob-moore/Navigation-Block-Enhancements/zipball/fc78199bd39bb1c039a61ed26925331d8a9aca66",
-                "reference": "fc78199bd39bb1c039a61ed26925331d8a9aca66",
+                "url": "https://api.github.com/repos/bob-moore/Navigation-Block-Enhancements/zipball/3d5d01f4a1fb4963d4829dbb2fac9caa5661fed7",
+                "reference": "3d5d01f4a1fb4963d4829dbb2fac9caa5661fed7",
                 "shasum": ""
             },
             "require": {
@@ -450,22 +455,22 @@
             "description": "Enhance the core navigation block",
             "support": {
                 "issues": "https://github.com/bob-moore/Navigation-Block-Enhancements/issues",
-                "source": "https://github.com/bob-moore/Navigation-Block-Enhancements/tree/v0.4.1"
+                "source": "https://github.com/bob-moore/Navigation-Block-Enhancements/tree/v0.4.2"
             },
-            "time": "2026-05-26T16:08:28+00:00"
+            "time": "2026-06-01T13:38:05+00:00"
         },
         {
             "name": "bmd/responsive-grid-extension",
-            "version": "0.2.0",
+            "version": "0.2.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bob-moore/Responsive-Grid-Extension.git",
-                "reference": "c2c5c876df3c5efd9331f6dc4181b29a13686d2a"
+                "reference": "fa79a863b5bc4c03ac8dc6c9540ee62b6c561390"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bob-moore/Responsive-Grid-Extension/zipball/c2c5c876df3c5efd9331f6dc4181b29a13686d2a",
-                "reference": "c2c5c876df3c5efd9331f6dc4181b29a13686d2a",
+                "url": "https://api.github.com/repos/bob-moore/Responsive-Grid-Extension/zipball/fa79a863b5bc4c03ac8dc6c9540ee62b6c561390",
+                "reference": "fa79a863b5bc4c03ac8dc6c9540ee62b6c561390",
                 "shasum": ""
             },
             "require": {
@@ -534,9 +539,9 @@
             "homepage": "https://github.com/bob-moore/Responsive-Grid-Extension",
             "support": {
                 "issues": "https://github.com/bob-moore/Responsive-Grid-Extension/issues",
-                "source": "https://github.com/bob-moore/Responsive-Grid-Extension/tree/0.2.0"
+                "source": "https://github.com/bob-moore/Responsive-Grid-Extension/tree/0.2.1"
             },
-            "time": "2026-05-26T17:14:46+00:00"
+            "time": "2026-06-01T13:38:05+00:00"
         },
         {
             "name": "dflydev/dot-access-data",
@@ -1654,16 +1659,16 @@
         },
         {
             "name": "composer/composer",
-            "version": "2.9.8",
+            "version": "2.10.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/composer/composer.git",
-                "reference": "39ee8baff8e97a1b657bbfcd6a236ff93a5efbb2"
+                "reference": "c13824d95608b15913a7c0def0a3dea4474b71fc"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/composer/composer/zipball/39ee8baff8e97a1b657bbfcd6a236ff93a5efbb2",
-                "reference": "39ee8baff8e97a1b657bbfcd6a236ff93a5efbb2",
+                "url": "https://api.github.com/repos/composer/composer/zipball/c13824d95608b15913a7c0def0a3dea4474b71fc",
+                "reference": "c13824d95608b15913a7c0def0a3dea4474b71fc",
                 "shasum": ""
             },
             "require": {
@@ -1716,7 +1721,7 @@
                     ]
                 },
                 "branch-alias": {
-                    "dev-main": "2.9-dev"
+                    "dev-main": "2.10-dev"
                 }
             },
             "autoload": {
@@ -1751,7 +1756,7 @@
                 "irc": "ircs://irc.libera.chat:6697/composer",
                 "issues": "https://github.com/composer/composer/issues",
                 "security": "https://github.com/composer/composer/security/policy",
-                "source": "https://github.com/composer/composer/tree/2.9.8"
+                "source": "https://github.com/composer/composer/tree/2.10.0"
             },
             "funding": [
                 {
@@ -1763,7 +1768,7 @@
                     "type": "github"
                 }
             ],
-            "time": "2026-05-13T07:28:38+00:00"
+            "time": "2026-05-28T09:22:08+00:00"
         },
         {
             "name": "composer/metadata-minifier",
@@ -3759,7 +3764,6 @@
                     "type": "github"
                 }
             ],
-            "abandoned": true,
             "time": "2020-10-26T13:08:54+00:00"
         },
         {
@@ -3815,7 +3819,6 @@
                     "type": "github"
                 }
             ],
-            "abandoned": true,
             "time": "2020-09-28T05:30:19+00:00"
         },
         {
@@ -6344,13 +6347,13 @@
     ],
     "aliases": [],
     "minimum-stability": "dev",
-    "stability-flags": [],
+    "stability-flags": {},
     "prefer-stable": true,
     "prefer-lowest": false,
-    "platform": [],
-    "platform-dev": [],
+    "platform": {},
+    "platform-dev": {},
     "platform-overrides": {
         "php": "8.2"
     },
-    "plugin-api-version": "2.6.0"
+    "plugin-api-version": "2.9.0"
 }

@@ -14,7 +14,7 @@
  * Plugin Name: MWF Blocks
  * Plugin URI:  https://www.midwestfamilymadison.com
  * Description: Addons and enhancements for the WordPress blocks.
- * Version:     1.0.3
+ * Version:     1.0.4
  * Author:      Mid-West Family Madison
  * Author URI:  https://www.midwestfamilymadison.com
  * Requires at least: 6.0

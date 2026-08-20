@@ -3,7 +3,7 @@ Contributors: midwestfamilymadison
 Tags: blocks, gutenberg, button, navigation, grid
 Requires at least: 6.0
 Tested up to: 7.0
-Stable tag: 1.0.3
+Stable tag: 1.0.4
 Requires PHP: 8.2
 License: GPL-2.0-or-later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
@@ -28,6 +28,10 @@ MWF Blocks bundles several block enhancement packages into a single WordPress pl
 3. Upload the zip file and activate the plugin.
 
 == Changelog ==
+
+= 1.0.4 =
+
+* Update Navigation Block Enhancements to 0.4.3.
 
 = 1.0.3 =
 

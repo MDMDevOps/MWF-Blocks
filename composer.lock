@@ -384,16 +384,16 @@
         },
         {
             "name": "bmd/navigation-block-enhancements",
-            "version": "v0.4.2",
+            "version": "v0.4.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bob-moore/Navigation-Block-Enhancements.git",
-                "reference": "3d5d01f4a1fb4963d4829dbb2fac9caa5661fed7"
+                "reference": "596bf705ac4eb3c234fa91d730bcc104c5501612"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bob-moore/Navigation-Block-Enhancements/zipball/3d5d01f4a1fb4963d4829dbb2fac9caa5661fed7",
-                "reference": "3d5d01f4a1fb4963d4829dbb2fac9caa5661fed7",
+                "url": "https://api.github.com/repos/bob-moore/Navigation-Block-Enhancements/zipball/596bf705ac4eb3c234fa91d730bcc104c5501612",
+                "reference": "596bf705ac4eb3c234fa91d730bcc104c5501612",
                 "shasum": ""
             },
             "require": {
@@ -455,9 +455,9 @@
             "description": "Enhance the core navigation block",
             "support": {
                 "issues": "https://github.com/bob-moore/Navigation-Block-Enhancements/issues",
-                "source": "https://github.com/bob-moore/Navigation-Block-Enhancements/tree/v0.4.2"
+                "source": "https://github.com/bob-moore/Navigation-Block-Enhancements/tree/v0.4.3"
             },
-            "time": "2026-06-01T13:38:05+00:00"
+            "time": "2026-08-20T14:32:09+00:00"
         },
         {
             "name": "bmd/responsive-grid-extension",

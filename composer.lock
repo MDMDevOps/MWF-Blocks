@@ -461,16 +461,16 @@
         },
         {
             "name": "bmd/responsive-grid-extension",
-            "version": "0.2.1",
+            "version": "0.2.2",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bob-moore/Responsive-Grid-Extension.git",
-                "reference": "fa79a863b5bc4c03ac8dc6c9540ee62b6c561390"
+                "reference": "c785c68ad6cb0447d951d241ffa5e5435152c9f3"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bob-moore/Responsive-Grid-Extension/zipball/fa79a863b5bc4c03ac8dc6c9540ee62b6c561390",
-                "reference": "fa79a863b5bc4c03ac8dc6c9540ee62b6c561390",
+                "url": "https://api.github.com/repos/bob-moore/Responsive-Grid-Extension/zipball/c785c68ad6cb0447d951d241ffa5e5435152c9f3",
+                "reference": "c785c68ad6cb0447d951d241ffa5e5435152c9f3",
                 "shasum": ""
             },
             "require": {
@@ -539,9 +539,9 @@
             "homepage": "https://github.com/bob-moore/Responsive-Grid-Extension",
             "support": {
                 "issues": "https://github.com/bob-moore/Responsive-Grid-Extension/issues",
-                "source": "https://github.com/bob-moore/Responsive-Grid-Extension/tree/0.2.1"
+                "source": "https://github.com/bob-moore/Responsive-Grid-Extension/tree/0.2.2"
             },
-            "time": "2026-06-01T13:38:05+00:00"
+            "time": "2026-09-03T15:25:54+00:00"
         },
         {
             "name": "dflydev/dot-access-data",

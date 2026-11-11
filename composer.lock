@@ -336,16 +336,16 @@
         },
         {
             "name": "bmd/github-wp-updater",
-            "version": "0.1.6",
+            "version": "0.1.7",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bob-moore/github-plugin-updater.git",
-                "reference": "55723d3eaa488b67de45472f35e95dca77786975"
+                "reference": "f6252dbea957073036c44849087cd83219597d32"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bob-moore/github-plugin-updater/zipball/55723d3eaa488b67de45472f35e95dca77786975",
-                "reference": "55723d3eaa488b67de45472f35e95dca77786975",
+                "url": "https://api.github.com/repos/bob-moore/github-plugin-updater/zipball/f6252dbea957073036c44849087cd83219597d32",
+                "reference": "f6252dbea957073036c44849087cd83219597d32",
                 "shasum": ""
             },
             "require": {
@@ -378,9 +378,9 @@
             "description": "GitHub Updater for WordPress",
             "support": {
                 "issues": "https://github.com/bob-moore/github-plugin-updater/issues",
-                "source": "https://github.com/bob-moore/github-plugin-updater/tree/0.1.6"
+                "source": "https://github.com/bob-moore/github-plugin-updater/tree/0.1.7"
             },
-            "time": "2026-05-21T17:36:04+00:00"
+            "time": "2026-11-11T21:24:16+00:00"
         },
         {
             "name": "bmd/navigation-block-enhancements",

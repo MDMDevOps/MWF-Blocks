@@ -90,16 +90,16 @@
         },
         {
             "name": "bmd/button-block-enhancements",
-            "version": "v1.2.2",
+            "version": "v1.2.3",
             "source": {
                 "type": "git",
                 "url": "https://github.com/bob-moore/Button-Block-Enhancements.git",
-                "reference": "ac8a39f26901b77db6bc6e63af3fe4d5d2307989"
+                "reference": "cf344c61e17fe8f4da7a77c77e9b9e70b90db938"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/bob-moore/Button-Block-Enhancements/zipball/ac8a39f26901b77db6bc6e63af3fe4d5d2307989",
-                "reference": "ac8a39f26901b77db6bc6e63af3fe4d5d2307989",
+                "url": "https://api.github.com/repos/bob-moore/Button-Block-Enhancements/zipball/cf344c61e17fe8f4da7a77c77e9b9e70b90db938",
+                "reference": "cf344c61e17fe8f4da7a77c77e9b9e70b90db938",
                 "shasum": ""
             },
             "require": {
@@ -163,9 +163,9 @@
             "description": "Enable hover/focus colors and icon support to the core/button block",
             "support": {
                 "issues": "https://github.com/bob-moore/Button-Block-Enhancements/issues",
-                "source": "https://github.com/bob-moore/Button-Block-Enhancements/tree/v1.2.2"
+                "source": "https://github.com/bob-moore/Button-Block-Enhancements/tree/v1.2.3"
             },
-            "time": "2026-06-01T13:38:04+00:00"
+            "time": "2026-12-18T14:17:02+00:00"
         },
         {
             "name": "bmd/enable-list-icons",
